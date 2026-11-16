@@ -1,0 +1,27 @@
+{
+ "godot": {
+  "type": "stdio",
+  "command": "npx",
+  "args": [
+   "@coding-solo/godot-mcp"
+  ],
+  "env": {
+   "GODOT_PATH": "D:\\tool\\godot\\Godot_v4.6.1-stable_win64.exe"
+  }
+ },
+ "excel": {
+  "type": "stdio",
+  "command": "C:\\Users\\lenovo\\OneDrive\\Desktop\\claudeCodeTest\\.claude\\tools\\excel-mcp\\mcp-excel.exe",
+  "args": [],
+  "env": {}
+ },
+ "word-mcp": {
+  "type": "stdio",
+  "command": "npx",
+  "args": [
+   "-y",
+   "@knorq/docx-mcp-server"
+  ],
+  "env": {}
+ }
+}

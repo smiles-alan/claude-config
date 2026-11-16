@@ -1,0 +1,3 @@
+- [Bullfight card game design](project_bullfight_game.md) — Designing a new strategy card game based on 斗牛 with card-swapping and turn-based mechanics, digital PvE-first
+- [Revenue projection workflow](workflow_revenue_projection.md) — 收益制表工作流：从项目列表→储能汇总表匹配容量(MWh→kWh)→填入测算模板C16→输出各项目收益测算文件
+- [Inspection docs workflow](workflow_inspection_docs.md) — 检验指导书一套文件：过程检验(010)/来料检验(009)/首末件/巡检/来料报告的对应关系与固定规则
